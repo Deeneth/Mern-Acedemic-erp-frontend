@@ -1,0 +1,100 @@
+.grades {
+  padding: 20px;
+}
+
+.grades h1 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.grades-form {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.student-grades {
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.student-grades:last-child {
+  border-bottom: none;
+}
+
+.student-name {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.grade-inputs {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input-group label {
+  font-weight: bold;
+  color: #555;
+  font-size: 14px;
+}
+
+.input-group input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 100px;
+}
+
+.save-btn {
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.save-btn:hover {
+  background-color: #34495e;
+}
+
+.grades-table-section {
+  margin-top: 30px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.grades-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.grades-table th,
+.grades-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.grades-table th {
+  background-color: #2c3e50;
+  color: white;
+  font-weight: bold;
+}
+
+.grades-table tr:hover {
+  background-color: #f5f5f5;
+}

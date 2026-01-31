@@ -1,0 +1,135 @@
+.reports {
+  padding: 20px;
+  background-color: #f5f6fa;
+  min-height: 100vh;
+}
+
+.reports h2 {
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.filter-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+  border: 1px solid #e1e8ed;
+}
+
+.filter-card:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.filter-card label {
+  margin-right: 15px;
+  font-weight: 600;
+  color: #333;
+  font-size: 16px;
+}
+
+.filter-card select {
+  padding: 12px 16px;
+  border: 2px solid #e1e8ed;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+  background: white;
+}
+
+.filter-card select:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #666;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.report-table-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid #e1e8ed;
+}
+
+.report-table-card:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.report-table-card h3 {
+  padding: 25px;
+  margin: 0;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  border-bottom: 2px solid #e1e8ed;
+  color: #333;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.report-table-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report-table-card th,
+.report-table-card td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.report-table-card th {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.report-table-card tbody tr {
+  transition: background-color 0.3s ease;
+}
+
+.report-table-card tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.report-table-card .number {
+  text-align: center;
+  font-weight: 500;
+}
+
+.report-table-card .highlight {
+  color: #2c3e50;
+  font-weight: bold;
+  text-shadow: 0 1px 2px rgba(44, 62, 80, 0.1);
+}
+
+.report-table-card .present {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.report-table-card .absent {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.report-table-card .percentage {
+  color: #3498db;
+  font-weight: bold;
+}
